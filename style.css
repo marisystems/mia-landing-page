@@ -17,23 +17,37 @@ header,
 .hero {
     display: flex;
     background: #1f2937;
-    color: white;
-    
-    gap: 30px;
+    color: #F9FAF8;
     justify-content: space-between;
+    align-items: center;
 }
 
 header {
-    padding: 40px 150px 80px 150px;
+    padding: 10px 200px 80px 200px;
+}
+
+header h1 {
+    font-size: 24px;
 }
 
 .hero {
+    padding: 0px 200px 50px 200px;
+    justify-content: flex-start;
     gap: 50px;
-    padding: 0px 150px 50px 150px;
+
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: inherit;
+    font-weight: 900;
 }
 
 .hero p {
     max-width: 400px;
+    font-size: 18px;
+    color: #E5E7EB;
+
 }
 
 ul {
@@ -42,8 +56,33 @@ ul {
     gap: 20px;
 }
 
+button {
+    color: #eee;
+    font-weight: 800;
+    font-size: 15px;
+    background: #3882F6;
+    padding: 8px 25px;
+    border: none;
+    border-radius: 9px;
+}
+
 #temp-box {
     background: #eeeeee3c;
-    width: 500px;
     height: 200px;
+}
+
+#hero-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+#placeholder-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #8e9197;
+    align-self: stretch;
+    width: 60%;
 }
