@@ -85,7 +85,7 @@ header h1 {
 .quote p {
     font-size: 36px;
     font-weight: 300;
-    color: #1F2937
+    color: #1F2937;
     text-align: left;
 
 }
@@ -94,6 +94,17 @@ header h1 {
     text-align: right;
     font-size: 18px;
     font-weight: bold;
+}
+
+.sign-up {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 50px 200px;;
+    padding: 40px 100px;
+    background-color: #3882F6;
+    color: #eee;
+    border-radius: 10px;
 }
 
 ul {
@@ -137,4 +148,8 @@ button {
     background-color: #8e9197;
     align-self: stretch;
     width: 60%;
+}
+
+#sign-button {
+    border: 2px solid white;
 }
