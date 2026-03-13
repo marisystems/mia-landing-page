@@ -154,9 +154,11 @@ footer {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #8e9197;
+    /* background-color: #8e9197; */
+    border: 2px solid #eee;
+    border-radius: 10px;
+    background-color: rgb(232, 199, 199);
     align-self: stretch;
-    width: 60%;
 }
 
 #sign-button {
