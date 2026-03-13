@@ -31,9 +31,10 @@ header h1 {
 }
 
 .hero {
-    padding: 0px 200px 50px 200px;
+    padding: 0px 200px 150px 200px;
     justify-content: flex-start;
     gap: 50px;
+    margin-bottom: 50px;
 
 }
 
@@ -50,10 +51,61 @@ header h1 {
 
 }
 
+.information {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.container p {
+    max-width: 200px;
+    text-align: center;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    border: 5px solid #3882F6;
+    border-radius: 15%;
+}
+
+.quote {
+    background-color: #E5E7EB;
+    padding: 120px 350px;
+}
+
+.quote p {
+    font-size: 36px;
+    font-weight: 300;
+    color: #1F2937
+    text-align: left;
+
+}
+
+.quote .author {
+    text-align: right;
+    font-size: 18px;
+    font-weight: bold;
+}
+
 ul {
     list-style: none;
     display: flex;
     gap: 20px;
+}
+
+h2 {
+     width: 100vw;
+     text-align: center;
+     margin-bottom: 50px;
 }
 
 button {
